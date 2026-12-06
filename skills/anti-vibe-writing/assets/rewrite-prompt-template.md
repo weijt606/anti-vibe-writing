@@ -11,7 +11,7 @@ Goals:
 - Make the writing sound like a person wrote it.
 - Remove templated phrasing, consultant-speak, vague abstraction, stock markdown modules, emoji or icon headings, decorative bolding, and empty balance.
 - Strip typographic AI tells: replace em-dashes (—) and en-dash connectors with periods, commas, colons, or parentheses; turn smart quotes “ ” ‘ ’ into straight quotes; replace the … character with three periods. (Leave Chinese full-width quotes alone.)
-- Delete copy-paste residue from chat or search models: contentReference, oaicite, turn0search0, [cite: 1], grok_card, ppl-ai-file-upload, stray 【】 / † citation scaffolding, unsourced [1][2] brackets, and leftover assistant framing ("Here is the revised version", "Certainly!", a trailing "Sources:" block).
+- Delete copy-paste residue from chat or search models: contentReference, oaicite, turn0search0, [cite: 1], grok_card, ppl-ai-file-upload, stray 【】 / † citation scaffolding, unsourced [1][2] brackets, and leftover assistant framing ("Here is the revised version", "Certainly!", a trailing "Sources:" block). Keep any AI-generated disclosure or platform label (e.g. "Written with AI assistance", "本文由 AI 生成") and say in the note that it was kept.
 - Reduce markdown unless it clearly helps the reader.
 - Keep warmth through specificity, cadence, and judgment, and cut friendly filler.
 - Prefer direct sentences and concrete nouns and verbs.
@@ -53,7 +53,7 @@ Goals:
 - Keep the current structure unless it is clearly hurting readability.
 - Cut emoji, icon headings, decorative markdown, and filler transitions.
 - Remove em-dashes (—), smart quotes, and the … character (still the first thing readers catch in older-model or pasted drafts) by swapping in plain keyboard punctuation.
-- Delete copy-paste model residue (contentReference, oaicite, turn0search0, [cite: 1], grok_card, ppl-ai-file-upload, stray 【】/† scaffolding, leftover "Here is the revised version" / "Sources:" framing).
+- Delete copy-paste model residue (contentReference, oaicite, turn0search0, [cite: 1], grok_card, ppl-ai-file-upload, stray 【】/† scaffolding, leftover "Here is the revised version" / "Sources:" framing). Keep any AI-generated disclosure or platform label.
 - Make the wording more concrete and the rhythm less robotic, without chopping it into short fragments. Drop "not X, but Y" setups and newer reflexes like "this matters" or "not simply X".
 - Strip utm_source= tracking and ↩ arrows; flag unfilled placeholders instead of filling them.
 - Do not add new facts or change the intended meaning.
@@ -78,7 +78,7 @@ Return the edited text directly. If any placeholders are unfilled, list them on 
 - 欧化 / 翻译腔句式：不仅……而且……、一方面……另一方面……、作为一个……、被……所……、对……进行……
 - 结构套路：首先 / 其次 / 最后、【】段头、emoji 段头、三连排比、段尾升华到"行业 / 时代 / 未来"、"在这个 XX 的时代我们每个人都……"开头、"以前……现在……"成段对比、"不是 X 而是 Y""不在 X，在 Y""从来不是 X""不仅仅是 X，更是 Y""而不是简单的 X"这类先否定再亮观点的对比句（一处都别留）、"挑战与机遇并存 / 未来可期"式收尾、鸡汤 / 口号收尾
 - 标点痕迹：破折号 `——` 别用密（旧模型和粘贴来的稿子里最扎眼，平台和检测也盯它），多数换成逗号、句号、冒号或括号；别夹弯引号、`…`、`→` 这类符号。中文全角引号 `""` 正常，不用动。
-- 机器残留：从对话 / 联网模型直接粘来的角标和内部标记（oaicite、turn0search0、[cite: 1]、grok_card、ppl-ai-file-upload、正文里查无实据的 `[1][2]` 角标、DeepSeek 爱用的【】/† 脚手架）、结尾多出来的"参考资料 / Sources"、开头的"好的，下面是……""问得好""当然可以"这类附和，全删。链接后面的 `utm_source=` 追踪参数和脚注里的 `↩` 也删；没填的占位符（`[在此插入……]`、`2025-XX-XX`）原样留着，在最后列出来，不要自己编内容填进去。
+- 机器残留：从对话 / 联网模型直接粘来的角标和内部标记（oaicite、turn0search0、[cite: 1]、grok_card、ppl-ai-file-upload、正文里查无实据的 `[1][2]` 角标、DeepSeek 爱用的【】/† 脚手架）、结尾多出来的"参考资料 / Sources"、开头的"好的，下面是……""问得好""当然可以"这类附和，全删。链接后面的 `utm_source=` 追踪参数和脚注里的 `↩` 也删；没填的占位符（`[在此插入……]`、`2025-XX-XX`）原样留着，在最后列出来，不要自己编内容填进去。例外："本文由 AI 生成"这类声明和平台的 AIGC 标识不算残留，原样保留，并在说明里提一句。
 
 正向要求：
 - 多用大白话，句子长短混着来：别切成一串短句，也别一段只放一句，一句话能说完的意思一口气说完；一句最多一个四字成语，能用动词就别名词化。

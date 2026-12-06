@@ -6,7 +6,7 @@ license: MIT
 user-invocable: true
 disable-model-invocation: false
 metadata:
-  version: 1.9.0
+  version: 1.10.0
   language_support: [en, zh]
   tools: [Read, Edit, Write, Grep, Glob, Bash]
 ---
@@ -55,6 +55,8 @@ See [scenario-presets.md](./references/scenario-presets.md) for per-scenario con
 - Inventing examples, proof, data, or product claims
 - Repositioning the message when the user only asked for polish
 - Replacing an intentional house style with generic prettiness
+- Removing an AI-generated disclosure or label (see What to Remove Early)
+- Imitating a real person other than the user without that person's permission
 
 ## Before You Rewrite
 
@@ -97,6 +99,8 @@ Triggered by:
 - User provides samples ("here's how I usually write on Twitter")
 - User asks "can you learn my style"
 - After several rewrites the user still says "this isn't like me"
+
+Whose voice: the user's own, or a person who has authorized it (a ghostwriting client, a team account the user runs). If the samples come from another real person and authorization is unclear, ask before building a profile. Never produce text meant to pass as a real person's own words without their consent.
 
 Workflow: [learning-mode.md](./references/learning-mode.md). Profile template: [host-profile-template.md](./assets/host-profile-template.md). Extraction prompt: [style-extraction-prompt.md](./assets/style-extraction-prompt.md).
 
@@ -154,6 +158,7 @@ When changing the skill itself, compare behavior against [before-after-benchmark
 - Typographic tells, still the fastest thing readers catch in older-model or pasted drafts: em-dashes (`—` / `——`), en-dashes used as connectors, smart quotes `“ ” ‘ ’`, the `…` character, and stray `→ • ·` in prose. Replace by the job they do (period, comma, colon, parentheses) or restructure. See the typographic sections in the matching patterns reference.
 - Copy-paste residue from chat or search-enabled models: `contentReference` / `oaicite` / `turn0search0` / `[cite: 1]` / `grok_card` / `ppl-ai-file-upload`, stray `【】` or `†` citation scaffolding, unsourced `[1][2]` brackets, and leftover assistant framing ("Here is the revised version", trailing "Sources:"). Also tracking parameters (`utm_source=chatgpt.com`) and footnote arrows `↩`. Language-agnostic and exact-string, so delete on sight and let the deterministic gate catch the rest.
 - Unfilled placeholders (`[Insert X]`, `2025-XX-XX`, `INSERT_SOURCE_URL`): leave them in place, never fill one with an invented value, and list them in the closing note.
+- Keep AI disclosures out of this list. A line saying the text is AI-generated or AI-assisted ("本文由 AI 生成", "Written with AI assistance"), a platform's AIGC label, or a watermark or content-credential field is a disclosure, and it stays. China's AIGC labeling measures (in force since 2025-09-01) prohibit removing such labels, and the EU AI Act's transparency duties apply from 2026-08-02. Say in the closing note that it was kept. Whether to add a disclosure when publishing is the writer's decision under local law and platform rules.
 - Generic setup paragraphs that delay the point
 - Empty transitions: "it is important to note", "in today's landscape", 在……方面, 值得注意的是, 综上所述
 - Headings that only label the obvious
@@ -208,6 +213,7 @@ Add a short note only when one of these is true:
 - Facts were ambiguous in the source.
 - Proof is missing and the stronger version would require inventing it.
 - Unfilled placeholders remain in the text (list them).
+- An AI disclosure or label was kept.
 - The source asked for a very specific voice that conflicts with this skill.
 - A non-default voice mode was used, so name it ("Ran in human-texture mode" / "Applied host profile X").
 

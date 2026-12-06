@@ -6,6 +6,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## [1.10.0] - 2026-12-06
+
+Compliance guardrails from a project audit. The skill strips machine residue; these changes make sure it never strips a disclosure or helps impersonate someone.
+
+### Added
+
+- **AI disclosures are kept.** `SKILL.md`, `references/patterns-to-remove.md` and `references/chinese-patterns-to-remove.md` now separate residue from disclosure: "本文由 AI 生成" / "Written with AI assistance" lines, platform AIGC labels, and watermark or content-credential fields stay, and the closing note says so. The standalone rewrite prompts and `assets/final-pass-checklist.md` carry the same exception. Cites China's AIGC labeling measures (in force 2025-09-01) and the EU AI Act transparency duties (from 2026-08-02). "Do Not Use For" lists removing them
+- **Learning mode authorization.** Learning mode only builds a profile of the user's own voice or one they're authorized to write in; unclear third-party samples prompt a question first. Added to `SKILL.md`, `references/learning-mode.md` (when-to-use and 安全与边界), and an 授权 field in `assets/host-profile-template.md`
+- **Reddit preset**: follow subreddit rules that require labeling AI help or ban AI content
+- **Responsible use / 合规使用** section in both READMEs
+
+### Changed
+
+- CI pins `actions/checkout` to a commit SHA, and Dependabot keeps GitHub Actions current
+- `.gitignore` covers `.claude/settings.local.json` so contributors' local Claude Code settings stay out of commits
+
 ## [1.9.0] - 2026-11-15
 
 Catches up with how models write in late 2026 and fixes places where the skill broke its own rules. Sources: Wikipedia's "Signs of AI writing" (October 2026 revision), Graphite's 2026 model-by-model tell analysis as reported by TechCrunch, and 蒋雨恬's 2026 Chinese de-AI guide (公众号「有三思 U Sense」, reprinted by 36kr).

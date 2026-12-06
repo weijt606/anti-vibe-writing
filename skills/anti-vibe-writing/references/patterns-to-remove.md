@@ -31,6 +31,7 @@ When a draft is pasted straight out of a chat or search-enabled model, it often 
 - **Leftover conversational framing**: "Here is the revised version:", "Certainly! Below is...", "Sure, here's...", "I hope this helps! Let me know if...", "Would you like me to...", and a trailing "Sources:" block the reader never asked for.
 - **Tracking parameters in links**: `utm_source=chatgpt.com`, `utm_source=openai`, and similar tags that chat search appends to URLs. Strip the parameter and keep the clean link.
 - **Footnote return arrows `↩`** carried over from a chat interface's footnotes.
+- **Not residue: AI disclosures.** A statement that the text is AI-generated or AI-assisted, a platform's AIGC label, and watermark or content-credential metadata are disclosures meant for the reader. Keep them, and note in the closing line that they were kept. Removing them can breach labeling rules (China's AIGC labeling measures since 2025-09-01; EU AI Act transparency duties from 2026-08-02) and platform policies.
 - **Unfilled placeholders**: `[Insert X]`, `[Your Name]`, `[Article Title 1]`, `2025-XX-XX`, `INSERT_SOURCE_URL`, `PASTE_..._HERE`, `example.com` links standing in for a real source the text cites, and notes addressed to the user such as "Delete this section before submission". Never fill a placeholder with an invented value. Leave it visible and name it in the closing note so the writer supplies the real thing.
 
 These are exact strings, so a grep catches what the eye skims past. See the deterministic gate in the final-pass checklist.
