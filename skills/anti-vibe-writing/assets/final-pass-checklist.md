@@ -12,6 +12,7 @@ Use this checklist before returning rewritten copy.
 - No typographic AI tells: em-dashes (`—` / `——`), smart quotes, the `…` character, and stray `→ • ·` are replaced or restructured (English quotes straightened; Chinese full-width quotes left as is) unless the house style genuinely uses them everywhere.
 - No AI layout left over: scattered bolding, a heading per short chunk, bullets that should be a sentence, `> callouts`, and `---` rules are swapped for plain prose. Would you type this formatting in a message to a friend? If not, it's gone.
 - No copy-paste residue from chat or search models: `contentReference` / `oaicite` / `turn0search0` / `[cite: 1]` / `grok_card` / `ppl-ai-file-upload`, stray `【】` or `†` citation scaffolding, leftover "Here is the revised version" / "Sources:" framing, and unsourced `[1][2]` brackets.
+- Any AI-generated disclosure or platform label in the source ("Written with AI assistance", "本文由 AI 生成", an AIGC tag) is still there, and the note says it was kept.
 - Stock sections such as Overview, Key Features, or Conclusion are gone unless they earn their keep.
 - Repetition is gone.
 - No "not X, but Y" frames ("it's not X, it's Y", "Not that X. Just Y", 不是……而是, 不在……在, 从来不是): the claim is stated directly.

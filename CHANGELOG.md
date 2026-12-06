@@ -12,7 +12,7 @@ Compliance guardrails from a project audit. The skill strips machine residue; th
 
 ### Added
 
-- **AI disclosures are kept.** `SKILL.md`, `references/patterns-to-remove.md` and `references/chinese-patterns-to-remove.md` now separate residue from disclosure: "本文由 AI 生成" / "Written with AI assistance" lines, platform AIGC labels, and watermark or content-credential fields stay, and the closing note says so. Cites China's AIGC labeling measures (in force 2025-09-01) and the EU AI Act transparency duties (from 2026-08-02). "Do Not Use For" lists removing them
+- **AI disclosures are kept.** `SKILL.md`, `references/patterns-to-remove.md` and `references/chinese-patterns-to-remove.md` now separate residue from disclosure: "本文由 AI 生成" / "Written with AI assistance" lines, platform AIGC labels, and watermark or content-credential fields stay, and the closing note says so. The standalone rewrite prompts and `assets/final-pass-checklist.md` carry the same exception. Cites China's AIGC labeling measures (in force 2025-09-01) and the EU AI Act transparency duties (from 2026-08-02). "Do Not Use For" lists removing them
 - **Learning mode authorization.** Learning mode only builds a profile of the user's own voice or one they're authorized to write in; unclear third-party samples prompt a question first. Added to `SKILL.md`, `references/learning-mode.md` (when-to-use and 安全与边界), and an 授权 field in `assets/host-profile-template.md`
 - **Reddit preset**: follow subreddit rules that require labeling AI help or ban AI content
 - **Responsible use / 合规使用** section in both READMEs
