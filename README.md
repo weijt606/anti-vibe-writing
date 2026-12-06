@@ -177,6 +177,10 @@ AI-writing research (added in 1.9.0):
 
 These are independent projects and writeups with their own scope; this repo borrows their ideas and none of their code. If you maintain one of them and want a credit adjusted, open an issue.
 
+## Responsible use
+
+The skill edits how a text reads. It keeps any AI-generated disclosure or platform label already in the draft, and learning mode only matches your own voice or one you're authorized to write in. Whether a published piece needs an AI disclosure is up to you, under your local rules (for example China's AIGC labeling measures or the EU AI Act) and the platform's policy, including subreddits that ban or require labeling of AI content.
+
 ## Contributing
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md) for how to add new patterns, benchmarks, or scenario presets.
@@ -192,5 +196,7 @@ This project is open source under the MIT License. See `LICENSE`.
 - Keep structure only when it helps the reader.
 
 ## What's new
+
+**1.10.0**: compliance guardrails. AI-generated disclosures and platform labels are kept, learning mode only learns your own or an authorized voice, and the Reddit preset follows subreddit AI rules.
 
 **1.9.0**: catches up with how models write in late 2026 ("this matters", "not simply X", fewer em-dashes, Chinese 过度拔高 and "最" overuse, placeholders and tracking links), adds a list of features too weak to call a text AI-written on their own, and fixes places where the skill broke its own rules. Each version's full notes are in [Releases](https://github.com/weijt606/anti-vibe-writing/releases), and the whole history is in [CHANGELOG.md](./CHANGELOG.md).
