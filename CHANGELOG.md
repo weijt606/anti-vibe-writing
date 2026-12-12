@@ -6,6 +6,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+### Changed
+
+- **Use cases / 适用场景** in both READMEs rewritten: a table of the six scenario presets (now including Reddit) with what each changes and links to the matching examples, three other ways to use the skill (diagnose first, light cleanup, a consistent voice across a series), and where it doesn't fit. The Voice modes line now lists Reddit among the presets
+- CI: `actions/checkout` bumped from v4 to v7.0.1, still pinned to a commit SHA (Dependabot, #6)
+
 ## [1.10.0] - 2026-12-06
 
 Compliance guardrails from a project audit. The skill strips machine residue; these changes make sure it never strips a disclosure or helps impersonate someone.

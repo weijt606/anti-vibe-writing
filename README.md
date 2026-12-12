@@ -84,7 +84,7 @@ The skill runs in one of three modes:
 | Human texture | Personal blogs, founder notes, social posts | "Loosen it up" / "blog voice" / "make it feel personal" |
 | Learning mode | Series content, personal newsletters, voice-consistent comms | User provides samples, or asks "learn my style" |
 
-Modes combine with scenario presets (tweet / Weibo / blog / podcast / report). Conflict resolution rules are documented in `SKILL.md`.
+Modes combine with scenario presets (tweet / Weibo / Reddit / blog / podcast / report). Conflict resolution rules are documented in `SKILL.md`.
 
 Human-texture mode also has a **social-only "casual typing" (随手打) layer** (off by default; turn it on by naming it, "casual typing" / "开随手打", or describing the effect, "like a quick phone post"; matched by intent, not a fixed phrase, and a plain "loosen it up" won't trigger it): a tiny amount of phone-typing texture on casual posts (dropped end punctuation, no capitalization, an omitted particle) that **never touches numbers, names, or links** and never makes meaning-changing typos. It's phone-typing texture, not error injection to dodge AI detectors.
 
@@ -92,14 +92,26 @@ Human-texture mode also has a **social-only "casual typing" (随手打) layer** 
 
 **The flagship case: Chinese posts on X.** Chinese AI-smell is most obvious on X: 赋能 / 打通, 首先 / 其次, three-clause parallelism, and machine-translation syntax give it away at a glance. This skill is built for exactly that: take an "obviously AI-written" Chinese post and make it read like something a person actually typed. See [`examples/07-tweet-zh.md`](./examples/07-tweet-zh.md) and [`examples/08-translationese-zh.md`](./examples/08-translationese-zh.md).
 
-Other common cases:
+Name the scenario in one line ("this is a Reddit comment") and the matching preset sets the shape of the result. Each preset is in [`references/scenario-presets.md`](./skills/anti-vibe-writing/references/scenario-presets.md).
 
-- Social posts (X, Weibo, Jike, RedNote)
-- Blogs, newsletters, public WeChat articles
-- Podcast show notes and video scripts
-- README cleanup
-- Product docs and landing page copy
-- Proposals, founder notes, technical memos, internal reports
+| Scenario | What the preset does |
+|---|---|
+| X / Twitter posts and threads | Hook in the first line, no markdown lists, each tweet in a thread stands alone, concrete numbers in place of "a lot". Example: [`03-tweet.md`](./examples/03-tweet.md) |
+| Weibo, Jike, RedNote | Short broken paragraphs for phone screens, emoji and hashtags by platform habit, no 导语 + 一二三四 + 总结 article frame. Example: [`04-weibo.md`](./examples/04-weibo.md) |
+| Reddit and forum comments | Reads as genuine help: one concrete detail, no em-dashes, at most one link, affiliations disclosed, and subreddit rules on AI content followed |
+| Blogs, newsletters, WeChat articles | The point arrives early, every subheading carries information, the ending gives the reader something to take away |
+| Podcast show notes, video scripts | Spoken rhythm, timestamps only for moments worth jumping to, guest quotes kept verbatim, no pile of guest titles |
+| Reports, technical memos, internal docs | A clear conclusion, quantified uncertainty, trade-offs written out, no emoji. Example: [`06-technical-memo.md`](./examples/06-technical-memo.md) |
+
+Without a named scenario the default clean mode handles README cleanup ([`01-readme-en.md`](./examples/01-readme-en.md)), product docs, landing page copy, proposals, and founder notes ([`05-founder-note.md`](./examples/05-founder-note.md)).
+
+Other ways to use it:
+
+- **Diagnose first.** Ask "what makes this read as AI?" to get the main sources of AI smell and a few representative fixes before any rewrite. The diagnosis judges by co-occurrence, so a couple of em-dashes or perfect grammar alone won't get a text called AI-written.
+- **Light cleanup.** Say "keep the structure, just clean the wording" when the outline is already right; the Light Cleanup block in [`assets/rewrite-prompt-template.md`](./skills/anti-vibe-writing/assets/rewrite-prompt-template.md) does the same in any agent.
+- **A consistent voice across a series.** Give a few of your own posts and learning mode builds a host profile, so a newsletter or a run of founder updates keeps sounding like you.
+
+Where it doesn't fit: writing a first draft from scratch, inventing data, examples or proof, removing an AI-generated disclosure, writing as a real person who hasn't authorized it, or trying to beat an AI detector. The skill edits how a text reads and keeps what it says.
 
 ## Output goals
 

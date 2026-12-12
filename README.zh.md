@@ -82,7 +82,7 @@ git clone https://github.com/weijt606/anti-vibe-writing.git
 | 人味儿质感 | 个人博客、创始人笔记、社交媒体 | "放松一点 / 博客风 / 像本人写的" |
 | 学习模式 | 系列内容、个人 newsletter、声音一致的对外沟通 | 用户提供样本，或说"学我的风格" |
 
-模式可与场景预设（推特 / 微博 / 博客 / 播客 / 报告）叠加。冲突时的优先级在 `SKILL.md` 里写明。
+模式可与场景预设（推特 / 微博 / Reddit / 博客 / 播客 / 报告）叠加。冲突时的优先级在 `SKILL.md` 里写明。
 
 人味儿质感模式下还有一个**社交专用的「随手打」子档**（默认关，需明确要求才开，说"开随手打"或"像手机随手发的"都行，按意图识别，不认死某句话；只说"放松一点"不会触发）：只在推特 / 微博等休闲场景加极少量随手感，比如漏句末标点、不大写、漏个虚词，**绝不碰数字、名称、链接**，也不做会改义的错别字。它是手机口语手感，不是"制造错误骗检测"。
 
@@ -90,14 +90,26 @@ git clone https://github.com/weijt606/anti-vibe-writing.git
 
 **最典型的一个场景：中文推特（X）。** 中文里的 AI 味在 X 上最容易露馅："赋能、打通""首先其次"、三连排比、机翻句式，一眼就能看出是 AI 写的。这个 skill 就是专门冲着这种"明显是机器写的"中文短贴去的，把它改回像真人随手发的那种。前后对照见 [`examples/07-tweet-zh.md`](./examples/07-tweet-zh.md) 和 [`examples/08-translationese-zh.md`](./examples/08-translationese-zh.md)。
 
-其他常见场景:
+用一句话说清场景（"这是一条 Reddit 评论"），对应的预设就会定下成稿的形态。每个预设的完整约束见 [`references/scenario-presets.md`](./skills/anti-vibe-writing/references/scenario-presets.md)。
 
-- 社交媒体（X、微博、即刻、小红书）
-- 博客、newsletter、公众号
-- 播客 show notes 与视频脚本
-- README 清理
-- 产品文档、落地页文案
-- 提案、创始人笔记、技术备忘、内部报告
+| 场景 | 预设会怎么改 |
+|---|---|
+| X / 推特发帖、串帖 | 第一句钩住人，不用 markdown 列表，串帖每条能单独读，用具体数字代替"很多"。示例：[`03-tweet.md`](./examples/03-tweet.md)、[`07-tweet-zh.md`](./examples/07-tweet-zh.md) |
+| 微博、即刻、小红书 | 段落短、多换行，适合手机屏读；emoji 和话题标签按平台习惯；不用"导语 + 一二三四 + 总结"那套。示例：[`04-weibo.md`](./examples/04-weibo.md) |
+| Reddit、英文论坛评论 | 读着像真心帮忙：给一个具体细节，不用破折号，最多一个链接，有利益关系主动披露，遵守子版块对 AI 内容的规定 |
+| 博客、公众号、Newsletter | 论点早出现，每个小标题都带信息，结尾落到读者能拿走什么 |
+| 播客 show notes、视频脚本 | 按说话的节奏写，时间戳只标值得跳过去的地方，嘉宾原话照引，不堆头衔 |
+| 专业报告、技术备忘、内部文档 | 结论明确，不确定性量化，写清取舍，不用 emoji。示例：[`06-technical-memo.md`](./examples/06-technical-memo.md) |
+
+不说场景时，默认的干净模式也适用于 README 清理（[`02-readme-zh.md`](./examples/02-readme-zh.md)）、产品文档、落地页文案、提案和创始人笔记（[`05-founder-note.md`](./examples/05-founder-note.md)）。
+
+另外几种用法：
+
+- **先诊断再改。** 问一句"这段哪里有 AI 味"，会先列出主要的 AI 味来源和几处代表性改法，再决定要不要整篇改。诊断看的是多个特征同时出现，只有一两个破折号或者语法太完美，不会被判成 AI 写的。
+- **轻度清理。** 大纲已经没问题时，说"结构别动，只改措辞"。在其他 agent 里，用 [`assets/rewrite-prompt-template.md`](./skills/anti-vibe-writing/assets/rewrite-prompt-template.md) 里的 Light Cleanup 指令块效果一样。
+- **系列内容保持同一个声音。** 给几篇你自己写的，学习模式会建一份 host profile，公众号连载或创始人周报就能一直像你写的。
+
+不适合的情况：从零写初稿；编数据、例子或证据；删掉 AI 生成声明；冒用未授权的真实人物口吻；拿来躲 AI 检测。这个 skill 只改文字读起来的感觉，不改内容本身。
 
 ## 目标输出
 
